@@ -1,12 +1,13 @@
 import 'package:flutter/material.dart';
+import 'package:modelhandling/screen/chat_screen.dart';
 import 'package:modelhandling/screen/login_screen.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 void main() async{
   WidgetsFlutterBinding.ensureInitialized();
     await Supabase.initialize(
-      url: "", 
-      anonKey: "");
+      url: "https://wnrnimzbhflarljnqwil.supabase.co", 
+      anonKey: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inducm5pbXpiaGZsYXJsam5xd2lsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzY5MzQzODMsImV4cCI6MjA5MjUxMDM4M30.yTseisUXk8uYmnTmqEj5ZBbnLsRjHraC5O1wIqd_IMs");
 
   runApp(const MyApp());
 }
@@ -21,7 +22,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const LoginPage(),
+      home: const ChatPage(username: "Caleb"),
     );
   }
 }
